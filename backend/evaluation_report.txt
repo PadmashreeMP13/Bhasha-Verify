@@ -1,0 +1,39 @@
+=======================================================
+BHASHA-VERIFY COMBINED MODEL EVALUATION
+=======================================================
+ECAPA experimental threshold: 0.5
+ECAPA records: 16
+AASIST records: 26
+Combined records: 26
+
+1. ECAPA SPEAKER VERIFICATION
+----------------------------------------
+Genuine Acceptance Rate: 100.00% (3/3)
+False Rejection Rate: 0.00%
+False Acceptance Rate (impostors): 0.00% (0/9)
+
+2. AASIST ANTI-SPOOFING
+----------------------------------------
+Genuine: 0/3 classified as SPOOF (0.00%)
+Impostor: 0/9 classified as SPOOF (0.00%)
+Replay: 3/4 classified as SPOOF (75.00%)
+Spoof: 2/10 classified as SPOOF (20.00%)
+
+3. COMBINED ECAPA + AASIST DECISION
+----------------------------------------
+Genuine: 3/3 accepted by both models
+Impostor: 0/9 accepted by both models
+Replay: 0/4 accepted by both models
+
+4. DATASET LIMITATIONS
+----------------------------------------
+Synthetic recordings: 10
+Synthetic recordings also tested with ECAPA: 0
+Synthetic combined evaluation: NOT AVAILABLE until ECAPA tests these recordings.
+All metrics are preliminary and based on a small dataset.
+AASIST bona fide probabilities are model scores, not calibrated security probabilities.
+AASIST classifies audio authenticity, not speaker identity.
+
+Detailed CSV: C:\Users\palla\Desktop\Bhasha-Verify\backend\combined_evaluation_results.csv
+Text report: C:\Users\palla\Desktop\Bhasha-Verify\backend\evaluation_report.txt
+=======================================================

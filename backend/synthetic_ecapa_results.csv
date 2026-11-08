@@ -1,0 +1,11 @@
+filename,similarity_score,prediction,status
+synthetic_01_en_female.mp3,0.0615,REJECTED,SUCCESS
+synthetic_02_en_male.mp3,0.106,REJECTED,SUCCESS
+synthetic_03_en_expressive.mp3,0.0465,REJECTED,SUCCESS
+synthetic_04_hi_female.mp3,0.0647,REJECTED,SUCCESS
+synthetic_05_hi_male.mp3,0.0609,REJECTED,SUCCESS
+synthetic_06_kn_female.mp3,0.0848,REJECTED,SUCCESS
+synthetic_07_kn_male.mp3,0.0727,REJECTED,SUCCESS
+synthetic_08_en_female.mp3,0.0839,REJECTED,SUCCESS
+synthetic_09_hi_female.mp3,0.1359,REJECTED,SUCCESS
+synthetic_10_kn_female.mp3,0.0064,REJECTED,SUCCESS

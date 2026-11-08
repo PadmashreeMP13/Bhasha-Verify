@@ -1,0 +1,44 @@
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# React
+node_modules/
+dist/
+
+# IDE
+.vscode/
+
+# Additional Python environment
+.venv-voice/
+
+# Environment files
+*.env
+.env.*
+!.env.example
+# Additional environments and generated model cache
+.venv-cloning/
+.cache/
+.eval_results/
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary voice recordings
+*.wav
+*.m4a
+*.mp3
+*.webm
+*.ogg
+*.flac
+
+# Logs
+*.log
+
+# Downloaded model cache
+pretrained_models/

@@ -1,0 +1,17 @@
+file,actual_class,speaker_id,similarity_score
+genuine_1.m4a,Genuine,user_001,0.7078
+genuine_2.m4a,Genuine,user_001,0.6636
+genuine_3.m4a,Genuine,user_001,0.6927
+recording_1.m4a,Impostor,person3,0.2384
+recording_2.m4a,Impostor,person3,0.2296
+recording_3.m4a,Impostor,person3,0.263
+recording_1.m4a,Impostor,person_1,0.3049
+recording_2.m4a,Impostor,person_1,0.3124
+recording_3.m4a,Impostor,person_1,0.2913
+recording_1.m4a,Impostor,person_2,0.237
+recording_2.m4a,Impostor,person_2,0.2082
+recording_3.m4a,Impostor,person_2,0.2124
+replay_1.m4a,Replay,replay_samples,0.1932
+replay_2.m4a,Replay,replay_samples,0.3012
+replay_3.m4a,Replay,replay_samples,0.319
+replay_person2.m4a,Replay,replay_samples,0.1207
